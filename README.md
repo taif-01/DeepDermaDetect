@@ -15,6 +15,11 @@ The project integrates:
 - Resume Training Support
 
 ---
+pip install -r requirements.txt
+
+# For Apple Silicon (M1/M2/M3/M4)
+pip install torch torchvision torchaudio
+
 
 # Project Structure
 
